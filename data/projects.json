@@ -1,0 +1,120 @@
+[
+  {
+    "id": "securebank",
+    "number": "01 // ENTERPRISE",
+    "badge": "Banking & Finance",
+    "title": "SecureBank – Banking Web Application",
+    "subtitle": "Secure Financial Transaction & Session Management System",
+    "category": ".NET / Backend",
+    "filterTags": [".NET / Backend", "Full Stack", "Banking & FinTech"],
+    "techStack": [
+      "C#",
+      "ASP.NET MVC",
+      "ADO.NET",
+      "SQL Server",
+      "Session Management",
+      "HTML5 / CSS3"
+    ],
+    "problem": "Financial portals require strict transactional atomicity and strong defense against SQL injection, CSRF, and XSS attacks when handling sensitive user registrations, deposits, withdrawals, and instant fund transfers.",
+    "solution": "Engineered an enterprise ASP.NET MVC banking web application backed by ADO.NET parameterized queries, ACID-compliant database transactions, server-side input validation, and hardened Session Management.",
+    "architectureHighlights": [
+      "Engineered a secure web application handling core banking operations including user registration, instant fund transfers, deposits, and withdrawal transactions.",
+      "Built a reliable data persistence layer utilizing ADO.NET for precise CRUD operations, prepared statements, and robust ACID transaction handling.",
+      "Formulated comprehensive backend input validations and secure Session Management to mitigate common web security vulnerabilities (SQLi, CSRF, XSS).",
+      "Applied strict MVC architecture to enforce complete separation of concerns, improving overall code maintainability and enterprise scalability."
+    ],
+    "impact": "Eliminated partial-transfer inconsistencies through ACID rollbacks and enforced strict MVC separation for maintainable, audit-ready financial workflows.",
+    "githubUrl": "https://github.com/harshalsonar-dev",
+    "liveUrl": "",
+    "image": ""
+  },
+  {
+    "id": "shopsphere",
+    "number": "02 // PLATFORM",
+    "badge": "E-Commerce Ecosystem",
+    "title": "ShopSphere – E-Commerce Platform",
+    "subtitle": "Full Stack Product Filtering & Role-Based Management System",
+    "category": "Full Stack",
+    "filterTags": ["Full Stack", ".NET / Backend", "E-Commerce & Cloud"],
+    "techStack": [
+      "C#",
+      "ASP.NET Core MVC",
+      "Entity Framework Core",
+      "SQL Server",
+      "LINQ",
+      "Bootstrap 5"
+    ],
+    "problem": "Growing e-commerce catalogs suffer from slow search/filtering queries and unauthorized admin surface exposure when inventory, carts, orders, and user roles are tightly coupled.",
+    "solution": "Architected a responsive ASP.NET Core MVC e-commerce platform with a normalized SQL Server schema, Entity Framework Core + LINQ query optimization, and Role-Based Access Control (Admin / Customer).",
+    "architectureHighlights": [
+      "Architected a fully responsive e-commerce web application featuring dynamic multi-attribute product filtering, real-time search, and custom category-based navigation.",
+      "Engineered a normalized relational database schema managing user identities, real-time product inventories, shopping carts, and order tracking tables.",
+      "Implemented secure user authentication and role-based authorization (Admin / Customer), protecting administrative dashboards and payment workflows.",
+      "Optimized data access layers using LINQ queries and Entity Framework Core, minimizing database roundtrips and ensuring rapid page responses."
+    ],
+    "impact": "Reduced database roundtrips via tuned LINQ projections and secured administrative inventory & checkout pipelines with strict role-based authorization.",
+    "githubUrl": "https://github.com/harshalsonar-dev",
+    "liveUrl": "",
+    "image": ""
+  },
+  {
+    "id": "devchat",
+    "number": "03 // COLLABORATION",
+    "badge": "Real-Time WebSockets",
+    "title": "DevChat – Developer Collaboration Platform",
+    "subtitle": "Real-Time Full-Duplex Team Messaging & Live Code Sharing",
+    "category": "Frontend & Real-Time",
+    "filterTags": ["Full Stack", "Frontend & Real-Time", ".NET / Backend"],
+    "techStack": [
+      "C#",
+      "ASP.NET Core",
+      "SignalR",
+      "WebSockets",
+      "SQL Server",
+      "JavaScript",
+      "Bootstrap 5"
+    ],
+    "problem": "Engineering teams need sub-second team messaging, presence updates, and readable multi-language code sharing without polling overhead or fragmented chat history.",
+    "solution": "Built a full-duplex collaboration platform powered by ASP.NET Core SignalR and WebSockets, featuring public channels, 1-on-1 DMs, typing indicators, syntax-highlighted code snippets, and paginated SQL Server persistence.",
+    "architectureHighlights": [
+      "Engineered a high-performance real-time communication platform utilizing ASP.NET Core SignalR and WebSockets for low-latency bidirectional messaging.",
+      "Implemented channel-based team collaboration with public developer channels, private 1-on-1 direct messaging, online presence indicators, and live typing events.",
+      "Integrated multi-language syntax-highlighted code snippet sharing with one-click copy, markdown support, and instant code preview capabilities.",
+      "Architected persistent conversation history using SQL Server with connection pooling and optimized pagination queries for fast message retrieval."
+    ],
+    "impact": "Delivered low-latency bidirectional messaging with instant code preview and fast paginated history retrieval backed by SQL Server connection pooling.",
+    "githubUrl": "https://github.com/harshalsonar-dev/DevChat.Client",
+    "liveUrl": "",
+    "image": ""
+  },
+  {
+    "id": "carepulse",
+    "number": "04 // CLINICAL",
+    "badge": "HealthTech Solution",
+    "title": "CarePulse – Healthcare & Clinical Appointment System",
+    "subtitle": "Smart Doctor Scheduling, Electronic Records & Clinical Workflows",
+    "category": "Full Stack",
+    "filterTags": ["Full Stack", ".NET / Backend", "HealthTech"],
+    "techStack": [
+      "C#",
+      "ASP.NET Core MVC",
+      "Entity Framework Core",
+      "SQL Server",
+      "Azure Services",
+      "RESTful API",
+      "Bootstrap 5"
+    ],
+    "problem": "Clinics experience scheduling double-bookings, fragmented electronic health records (EHR), and manual prescription handling that slow down patient care and risk data privacy.",
+    "solution": "Developed an automated clinical scheduling and EHR platform using ASP.NET Core MVC, EF Core, RESTful APIs, Azure Services, multi-role RBAC (Patient, Doctor, Admin), and automated PDF prescription workflows.",
+    "architectureHighlights": [
+      "Resolved real-world clinical congestion by developing an automated patient appointment platform with real-time doctor availability calendars and conflict prevention logic.",
+      "Built secure electronic health record (EHR) management with strict Role-Based Access Control (Patient, Doctor, Admin) ensuring sensitive medical data privacy.",
+      "Engineered automated digital prescription generation with exportable PDF clinical summaries and consultation history tracking via Entity Framework Core.",
+      "Integrated background notification services to automatically dispatch appointment confirmation alerts, status changes, and cancellation management."
+    ],
+    "impact": "Prevented appointment slot conflicts with real-time availability validation and streamlined clinical handoffs via exportable PDF summaries and automated notifications.",
+    "githubUrl": "https://github.com/harshalsonar-dev/CarePulse",
+    "liveUrl": "",
+    "image": ""
+  }
+]
